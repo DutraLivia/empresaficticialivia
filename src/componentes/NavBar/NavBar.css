@@ -1,0 +1,36 @@
+.navbar {
+    background-color: #ffe6f0;
+    padding: 10px 0;
+    box-shadow: 0 2px 6px rgba(255, 105, 180, 0.3);
+    border-bottom: 3px solid #ff69b4; 
+    height: 70px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 25px 70px;
+}
+
+.navbar li {
+    display: inline;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #c71585; 
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px 70px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+
+}
+
+.navbar a:hover {
+    background-color: #ffb6c1; 
+    color: #fff;
+}
